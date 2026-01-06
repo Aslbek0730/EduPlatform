@@ -1,0 +1,64 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.1
+2 info using node@v24.11.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\ishlarim\vuejs\EduPlatform\frontend\.npmrc
+5 silly config load:file:C:\Users\Major\.npmrc
+6 silly config load:file:C:\Users\Major\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm rebuild esbuild
+8 verbose argv "rebuild" "esbuild"
+9 verbose logfile logs-max:10 dir:D:\ishlarim\vuejs\EduPlatform\frontend\.npm-cache\_logs\2026-01-04T13_33_19_516Z-
+10 verbose logfile D:\ishlarim\vuejs\EduPlatform\frontend\.npm-cache\_logs\2026-01-04T13_33_19_516Z-debug-0.log
+11 silly logfile done cleaning log files
+12 http fetch GET https://registry.npmjs.org/npm attempt 1 failed with ECONNREFUSED
+13 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+14 info run esbuild@0.25.12 postinstall node_modules/esbuild node install.js
+15 info run esbuild@0.25.12 postinstall { code: 'EPERM', signal: undefined }
+16 verbose stack Error: spawn EPERM
+16 verbose stack     at ChildProcess.spawn (node:internal/child_process:421:11)
+16 verbose stack     at spawn (node:child_process:796:9)
+16 verbose stack     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:39:16)
+16 verbose stack     at spawnWithShell (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:124:10)
+16 verbose stack     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:12:12)
+16 verbose stack     at runScriptPkg (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script-pkg.js:79:13)
+16 verbose stack     at runScript (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script.js:9:12)
+16 verbose stack     at C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\rebuild.js:332:17
+16 verbose stack     at run (C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:67:22)
+16 verbose stack     at C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:84:9
+17 error code EPERM
+18 error syscall spawn
+19 error errno -4048
+20 error Error: spawn EPERM
+20 error     at ChildProcess.spawn (node:internal/child_process:421:11)
+20 error     at spawn (node:child_process:796:9)
+20 error     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:39:16)
+20 error     at spawnWithShell (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:124:10)
+20 error     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:12:12)
+20 error     at runScriptPkg (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script-pkg.js:79:13)
+20 error     at runScript (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script.js:9:12)
+20 error     at C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\rebuild.js:332:17
+20 error     at run (C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:67:22)
+20 error     at C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:84:9 {
+20 error   errno: -4048,
+20 error   code: 'EPERM',
+20 error   syscall: 'spawn'
+20 error }
+21 error
+21 error The operation was rejected by your operating system.
+21 error It's possible that the file was already in use (by a text editor or antivirus),
+21 error or that you lack permissions to access it.
+21 error
+21 error If you believe this might be a permissions issue, please double-check the
+21 error permissions of the file and its containing directories, or try running
+21 error the command again as root/Administrator.
+22 silly unfinished npm timer build 1767533599907
+23 silly unfinished npm timer build:deps 1767533599907
+24 silly unfinished npm timer build:run:postinstall 1767533599911
+25 silly unfinished npm timer build:run:postinstall:node_modules/esbuild 1767533599911
+26 verbose cwd D:\ishlarim\vuejs\EduPlatform\frontend
+27 verbose os Windows_NT 10.0.26200
+28 verbose node v24.11.0
+29 verbose npm  v11.6.1
+30 verbose exit -4048
+31 verbose code -4048
+32 error A complete log of this run can be found in: D:\ishlarim\vuejs\EduPlatform\frontend\.npm-cache\_logs\2026-01-04T13_33_19_516Z-debug-0.log

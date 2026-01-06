@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-neutral-50;
+  }
+
+  html.dark {
+    @apply bg-neutral-900;
+  }
+
+  body {
+    @apply font-sans bg-neutral-50 text-neutral-900 antialiased;
+  }
+
+  html.dark body {
+    @apply bg-neutral-900 text-neutral-100;
+  }
+
+  html.dark input,
+  html.dark select,
+  html.dark textarea {
+    @apply border-neutral-700 bg-neutral-900 text-neutral-100 placeholder-neutral-500;
+  }
+}
+
+@layer components {
+  .card-surface {
+    @apply bg-white/90 backdrop-blur-xl border border-white/60 shadow-card rounded-2xl;
+  }
+}

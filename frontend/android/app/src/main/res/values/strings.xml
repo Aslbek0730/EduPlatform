@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Edu Parent</string>
+    <string name="title_activity_main">Edu Parent</string>
+    <string name="package_name">com.edu.parent</string>
+    <string name="custom_url_scheme">com.edu.parent</string>
+</resources>

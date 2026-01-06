@@ -1,0 +1,10 @@
+{
+  "appId": "com.edu.parent",
+  "appName": "Edu Parent",
+  "webDir": "dist",
+  "server": {
+    "url": "http://192.168.1.10:5173",
+    "cleartext": true
+  }
+}
+
